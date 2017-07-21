@@ -1,3 +1,5 @@
+``` gherkin    
+#language: pt
 Funcionalidade: Criar Tarefa por API
   Como consumidor de API
   Gostaria de Criar uma tarefa
@@ -12,3 +14,4 @@ Funcionalidade: Criar Tarefa por API
     E o novo recurso deve ter o status igual a "a fazer"
     E o status da resposta deve ser 201
     E não ter corpo
+```
